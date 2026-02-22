@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* light sky-blue background (calm, enterprise-friendly) */
+  --bg: 240 249 255; /* #F0F9FF */
+  --fg: 17 24 39;
+}
+html, body { height: 100%; }
+body { background: rgb(var(--bg)); color: rgb(var(--fg)); }
